@@ -1,0 +1,326 @@
+/*========================================
+    SEARCH HERO
+========================================*/
+
+.search-hero{
+
+    padding:150px 0 110px;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.65)
+    ),
+    url("../assets/images/shop-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    text-align:center;
+    color:var(--white);
+
+}
+
+.search-hero .container{
+
+    max-width:900px;
+    margin:auto;
+
+}
+
+.search-hero h1{
+
+    font-family:"Playfair Display", serif;
+    font-size:4rem;
+    font-weight:700;
+    margin-bottom:20px;
+    letter-spacing:1px;
+
+}
+
+.search-hero p{
+
+    max-width:650px;
+    margin:0 auto 50px;
+    line-height:1.9;
+    font-size:1.05rem;
+    color:rgba(255,255,255,.9);
+
+}
+
+/* Breadcrumb */
+
+.search-hero .breadcrumb{
+
+    margin-bottom:40px;
+    font-size:.95rem;
+
+}
+
+.search-hero .breadcrumb a{
+
+    color:var(--primary);
+    text-decoration:none;
+
+}
+
+.search-hero .breadcrumb span{
+
+    margin:0 8px;
+    color:#ddd;
+
+}
+
+/* Search Box */
+
+.search-box{
+
+    width:100%;
+    max-width:760px;
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+
+    background:rgba(255,255,255,.98);
+
+    padding:10px 12px 10px 22px;
+
+    border-radius:70px;
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.18);
+
+    transition:.35s;
+
+}
+
+.search-box:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.search-box:focus-within{
+
+    box-shadow:
+    0 0 0 4px rgba(200,155,60,.25),
+    0 18px 45px rgba(0,0,0,.18);
+
+}
+
+.search-box i{
+
+    color:var(--primary);
+    font-size:1.25rem;
+    margin-right:18px;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    border:none;
+    outline:none;
+    background:none;
+
+    font-size:1.05rem;
+    color:var(--dark);
+
+}
+
+.search-box input::placeholder{
+
+    color:#888;
+
+}
+
+.search-btn{
+
+    border:none;
+    outline:none;
+
+    background:var(--primary);
+    color:#fff;
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-weight:600;
+    transition:.3s;
+
+}
+
+.search-btn:hover{
+
+    background:var(--primary-dark);
+    transform:translateY(-2px);
+
+}
+
+/*========================================
+    POPULAR SEARCHES
+========================================*/
+
+.popular-searches{
+    margin:70px 0 50px;
+}
+
+.popular-searches h3{
+    font-family:"Playfair Display", serif;
+    font-size:2rem;
+    color:var(--dark);
+    margin-bottom:25px;
+}
+
+.popular-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.popular-tags button{
+    padding:14px 28px;
+    border:none;
+    border-radius:50px;
+    background:var(--light);
+    color:var(--dark);
+    font-size:.95rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.popular-tags button:hover{
+    background:var(--primary);
+    color:#fff;
+    transform:translateY(-3px);
+}
+
+
+/*========================================
+    RECENT SEARCHES
+========================================*/
+
+.recent-searches{
+    margin-bottom:70px;
+}
+
+.recent-searches h3{
+    font-family:"Playfair Display", serif;
+    font-size:2rem;
+    color:var(--dark);
+    margin-bottom:25px;
+}
+
+#recentSearches{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.recent-tag{
+    padding:12px 22px;
+    border-radius:50px;
+    background:#fff;
+    border:1px solid var(--border);
+    font-size:.95rem;
+    color:var(--gray);
+    transition:.3s;
+}
+
+.recent-tag:hover{
+    border-color:var(--primary);
+    color:var(--primary);
+}
+
+
+/*========================================
+    SEARCH RESULTS
+========================================*/
+
+.search-results{
+    margin-top:60px;
+}
+
+.search-results h2{
+    font-family:"Playfair Display", serif;
+    font-size:2.3rem;
+    color:var(--dark);
+    margin-bottom:35px;
+}
+
+
+/*========================================
+    EMPTY SEARCH
+========================================*/
+
+.empty-search{
+    display:none;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.empty-search i{
+    font-size:5rem;
+    color:var(--primary);
+    margin-bottom:25px;
+}
+
+.empty-search h2{
+    font-family:"Playfair Display", serif;
+    font-size:2.4rem;
+    color:var(--dark);
+    margin-bottom:18px;
+}
+
+.empty-search p{
+    max-width:500px;
+    margin:auto;
+    color:var(--gray);
+    line-height:1.8;
+}
+
+
+/*========================================
+    RESPONSIVE
+========================================*/
+
+@media (max-width:768px){
+
+    .popular-searches h3,
+    .recent-searches h3,
+    .search-results h2{
+        font-size:1.8rem;
+        text-align:center;
+    }
+
+    .popular-tags,
+    #recentSearches{
+        justify-content:center;
+    }
+
+    .popular-tags button,
+    .recent-tag{
+        width:100%;
+        max-width:300px;
+        text-align:center;
+    }
+
+    .empty-search{
+        padding:70px 20px;
+    }
+
+    .empty-search i{
+        font-size:4rem;
+    }
+
+    .empty-search h2{
+        font-size:2rem;
+    }
+
+}

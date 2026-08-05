@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | Velmira</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/shop.css">
+
+    <link rel="stylesheet"
+          href="css/home.css">
+
+    <link rel="stylesheet"
+          href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+<header>
+
+    <div class="container nav-container">
+
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <img src="assets/images/logo.png" alt="Velmira Logo">
+        </a>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <!-- Mobile Icons -->
+            <div class="mobile-icons">
+
+<a href="#" id="openSearchMobile">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span>Search</span>
+</a>
+
+                <a href="wishlist.html">
+                    <i class="fa-regular fa-heart"></i>
+                    <span>Wishlist</span>
+                </a>
+
+<a href="cart.html" class="cart-icon">
+
+    <span class="cart-icon-wrapper">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span class="cart-count">0</span>
+
+    </span>
+</a>
+
+            </div>
+
+        </nav>
+
+        <!-- Desktop Icons -->
+        <div class="nav-icons">
+
+<a href="#" id="openSearch">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</a>
+
+            <a href="wishlist.html">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+<a href="cart.html" class="cart-icon">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+<span class="cart-count">0</span>
+
+</a>
+
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button class="menu-toggle" aria-label="Toggle navigation">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </div>
+
+</header>
+
+<!--==================== SHOP HERO ====================-->
+
+<section class="shop-hero reveal">
+
+    <div class="container">
+
+        <h1>Shop Our Collection</h1>
+
+        <p>
+            Discover premium fashion products carefully selected for you.
+        </p>
+
+        <div class="breadcrumb">
+
+            <a href="index.html">Home</a>
+
+            <span>/</span>
+
+            <span>Shop</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==================== SEARCH ====================-->
+
+<section class="shop-tools reveal">
+
+    <div class="container">
+
+<input
+    type="text"
+    id="searchInput"
+    class="search-input"
+    placeholder="Search products..."
+>
+
+    </div>
+
+</section>
+
+<!--==================== FILTERS ====================-->
+
+<section class="shop-filters reveal">
+
+    <div class="container">
+
+<div class="filter-buttons">
+
+    <button class="active" data-filter="all">All</button>
+
+    <button data-filter="hair">Hair</button>
+
+    <button data-filter="bags">Bags</button>
+
+    <button data-filter="jewelry">Jewelry</button>
+
+    <button data-filter="watches">Watches</button>
+
+    <button data-filter="clothing">Clothing</button>
+
+    <button data-filter="perfumes">Perfumes</button>
+
+</div>
+
+    </div>
+
+</section>
+
+<!--==================== SHOP PRODUCTS ====================-->
+
+<section class="shop-products reveal">
+
+    <div class="container">
+
+      <div class="products-grid">
+
+<!-- ================= Hair ================= -->
+
+<div class="product-card"
+     data-id="1"
+     data-category="hair"
+     data-name="Luxury Wig"
+     data-price="85000"
+     data-image="assets/images/products/hair1.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/hair1.jpg" alt="Luxury Wig">
+        <span class="badge">New</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Hair</p>
+
+        <h3>Luxury Wig</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦85,000</span>
+        </div>
+
+        <div class="product-buttons">
+
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="product-card"
+     data-id="2"
+     data-category="hair"
+     data-name="Curly Wig"
+     data-price="78000"
+     data-image="assets/images/products/hair2.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/hair2.jpg" alt="Curly Wig">
+        <span class="badge">Hot</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Hair</p>
+
+        <h3>Curly Wig</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦78,000</span>
+        </div>
+
+        <div class="product-buttons">
+
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= Bags ================= -->
+
+<div class="product-card"
+     data-id="3"
+     data-category="bags"
+     data-name="Luxury Handbag"
+     data-price="35000"
+     data-image="assets/images/products/bag1.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/bag1.jpg" alt="Luxury Handbag">
+        <span class="badge">New</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Bags</p>
+
+        <h3>Luxury Handbag</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦35,000</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="product-card"
+     data-id="4"
+     data-category="bags"
+     data-name="Leather Tote Bag"
+     data-price="42000"
+     data-image="assets/images/products/bag2.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/bag2.jpg" alt="Leather Tote Bag">
+        <span class="badge">Sale</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Bags</p>
+
+        <h3>Leather Tote Bag</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦42,000</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= Jewelry ================= -->
+
+<div class="product-card"
+     data-id="5"
+     data-category="jewelry"
+     data-name="Gold Necklace"
+     data-price="25000"
+     data-image="assets/images/products/jewelry1.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/jewelry1.jpg" alt="Gold Necklace">
+        <span class="badge">Popular</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Jewelry</p>
+
+        <h3>Gold Necklace</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦25,000</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="product-card"
+     data-id="6"
+     data-category="jewelry"
+     data-name="Diamond Earrings"
+     data-price="22000"
+     data-image="assets/images/products/jewelry2.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/jewelry2.jpg" alt="Diamond Earrings">
+        <span class="badge">New</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Jewelry</p>
+
+        <h3>Diamond Earrings</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦22,000</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= Watches ================= -->
+
+<div class="product-card"
+     data-id="7"
+     data-category="watches"
+     data-name="Luxury Wristwatch"
+     data-price="28000"
+     data-image="assets/images/products/watch1.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/watch1.jpg" alt="Luxury Wristwatch">
+        <span class="badge">Sale</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Watches</p>
+
+        <h3>Luxury Wristwatch</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦28,000</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="product-card"
+     data-id="8"
+     data-category="watches"
+     data-name="Leather Watch"
+     data-price="32000"
+     data-image="assets/images/products/watch2.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/watch2.jpg" alt="Leather Watch">
+        <span class="badge">Hot</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Watches</p>
+
+        <h3>Leather Watch</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦32,000</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= Clothing ================= -->
+
+<div class="product-card"
+     data-id="9"
+     data-category="clothing"
+     data-name="Premium Hoodie"
+     data-price="18000"
+     data-image="assets/images/products/clothing1.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/clothing1.jpg" alt="Premium Hoodie">
+        <span class="badge">New</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Clothing</p>
+
+        <h3>Premium Hoodie</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦18,000</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="product-card"
+     data-id="10"
+     data-category="clothing"
+     data-name="Elegant Dress"
+     data-price="30000"
+     data-image="assets/images/products/clothing2.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/clothing2.jpg" alt="Elegant Dress">
+        <span class="badge">Popular</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Clothing</p>
+
+        <h3>Elegant Dress</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦30,000</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= Perfumes ================= -->
+
+<div class="product-card"
+     data-id="11"
+     data-category="perfumes"
+     data-name="Luxury Perfume"
+     data-price="18500"
+     data-image="assets/images/products/perfume1.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/perfume1.jpg" alt="Luxury Perfume">
+        <span class="badge">Hot</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Perfumes</p>
+
+        <h3>Luxury Perfume</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦18,500</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="product-card"
+     data-id="12"
+     data-category="perfumes"
+     data-name="Classic Perfume"
+     data-price="21000"
+     data-image="assets/images/products/perfume2.jpg">
+
+    <div class="product-image">
+        <img src="assets/images/products/perfume2.jpg" alt="Classic Perfume">
+        <span class="badge">Sale</span>
+    </div>
+
+    <div class="product-info">
+
+        <p class="category">Perfumes</p>
+
+        <h3>Classic Perfume</h3>
+
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+
+        <div class="price-row">
+            <span class="price">₦21,000</span>
+        </div>
+
+        <div class="product-buttons">
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button class="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+    
+   <!-- No Results -->
+        <p id="noResults" class="no-results">
+            No products found.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!--==================== FOOTER ====================-->
+
+<footer class="reveal">
+
+    <div class="container footer-container">
+
+        <!-- Company -->
+
+        <div class="footer-column">
+
+            <a href="index.html" class="logo">
+
+                <img src="assets/images/logo.png"
+                     alt="Velmira Logo">
+
+            </a>
+
+            <p>
+
+                Premium fashion products including bags,
+                clothing, jewelry, watches, perfumes,
+                and luxury hair collections.
+
+            </p>
+
+        </div>
+
+        <!-- Quick Links -->
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="shop.html">Shop</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Contact -->
+
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <ul>
+
+                <li><i class="fa-solid fa-location-dot"></i> Nigeria</li>
+
+<li>
+    <i class="fa-solid fa-phone"></i>
+    <a href="tel:+2348064323281">
+        +234 806 432 3281
+    </a>
+</li>
+
+<li>
+    <i class="fa-solid fa-envelope"></i>
+    <a href="mailto:info@velmira.com">
+        info@velmira.com
+    </a>
+</li>
+            </ul>
+
+        </div>
+
+        <!-- Social -->
+
+<div class="footer-socials">
+
+    <a href="https://www.facebook.com/#" target="_blank">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.instagram.com/#" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://wa.me/#" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</div>
+    </div>
+
+    
+    <div class="footer-bottom">
+
+        <p>
+
+            &copy; 2026 Velmira. All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!--========================================
+    TOAST NOTIFICATION
+=========================================-->
+
+<div id="toast" class="toast">
+
+    <i id="toastIcon" class="fa-solid fa-check"></i>
+
+    <span id="toastMessage"></span>
+
+</div>
+
+<!--========================================
+SEARCH OVERLAY
+=========================================-->
+
+<div id="searchOverlay" class="search-overlay">
+
+    <div class="search-overlay-content">
+
+        <!-- Close Button -->
+
+        <button class="close-search" id="closeSearch">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Heading -->
+
+        <h2>Search Velmira</h2>
+
+        <p>
+            Find luxury bags, watches, jewelry,
+            perfumes and more.
+        </p>
+
+        <!-- Search Box -->
+
+        <div class="overlay-search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="overlaySearchInput"
+                placeholder="Search products...">
+
+        </div>
+
+<!-- Results -->
+
+<div
+    class="overlay-section"
+    id="resultsSection">
+
+    <h3>Results</h3>
+
+    <div
+        id="liveSearchResults"
+        class="products-grid">
+
+    </div>
+
+</div>
+
+        <!-- Popular Searches -->
+
+        <div class="overlay-section">
+
+            <h3>Popular Searches</h3>
+
+            <div class="popular-tags">
+
+                <button data-search="bags">Luxury Bags</button>
+                <button data-search="perfumes">Perfumes</button>
+                <button data-search="jewelry">Jewelry</button>
+                <button data-search="hair">Hair</button>
+                <button data-search="watches">Watches</button>
+                <button data-search="shoes">Shoes</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

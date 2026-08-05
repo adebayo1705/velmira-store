@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | Velmira</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/cart.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<!--==================== HEADER ====================-->
+
+<header>
+
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            <img src="assets/images/logo.png" alt="Velmira Logo">
+        </a>
+
+        <nav class="navbar">
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <!-- Mobile Icons -->
+            <div class="mobile-icons">
+
+<a href="#" id="openSearchMobile">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span>Search</span>
+</a>
+
+                <a href="wishlist.html">
+                    <i class="fa-regular fa-heart"></i>
+                    <span>Wishlist</span>
+                </a>
+
+<a href="cart.html" class="cart-icon active">
+
+    <span class="cart-icon-wrapper">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span class="cart-count">0</span>
+
+    </span>
+</a>
+
+            </div>
+
+        </nav>
+
+        <!-- Desktop Icons -->
+        <div class="nav-icons">
+
+<a href="#" id="openSearch">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</a>
+
+            <a href="wishlist.html">
+                <i class="fa-regular fa-heart"></i>
+
+            </a>
+
+<a href="cart.html" class="cart-icon active">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+<span class="cart-count">0</span>
+
+</a>
+
+        </div>
+
+
+        <button class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+
+</header>
+
+<!--==================== HERO ====================-->
+
+<section class="cart-hero reveal">
+
+    <div class="container">
+
+        <h1>Shopping Cart</h1>
+
+        <p>
+            Review your selected products before proceeding to checkout.
+        </p>
+
+        <div class="breadcrumb">
+
+            <a href="index.html">Home</a>
+
+            <span>/</span>
+
+            <span>Cart</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==================== CART ====================-->
+
+<section class="cart-section reveal">
+
+    <div class="container">
+
+        <!-- Empty Cart -->
+
+        <div id="emptyCart" class="empty-cart">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <h2>Your Cart is Empty</h2>
+
+            <p>
+                Looks like you haven't added any products yet.
+            </p>
+
+            <a href="shop.html" class="btn">
+
+                Continue Shopping
+
+            </a>
+
+        </div>
+
+        <!-- Cart Items -->
+
+        <div id="cartItems" class="cart-items">
+
+            <!-- JavaScript will insert products here -->
+
+        </div>
+
+        <!-- Cart Summary -->
+
+        <div id="cartSummary" class="cart-summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+
+                <span>Subtotal</span>
+
+                <span id="subtotal">₦0</span>
+
+            </div>
+
+            <div class="summary-row">
+
+                <span>Delivery</span>
+
+                <span id="delivery">₦5,000</span>
+
+            </div>
+
+            <div class="summary-row total">
+
+                <span>Total</span>
+
+                <span id="total">₦5,000</span>
+
+            </div>
+
+<a href="checkout.html" class="checkout-btn">
+    Proceed to Checkout
+</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==================== FOOTER ====================-->
+
+<footer class=" reveal">
+
+    <div class="container footer-container">
+
+        <div class="footer-column">
+
+            <a href="index.html" class="logo">
+
+                <img src="assets/images/logo.png" alt="Velmira Logo">
+
+            </a>
+
+            <p>
+
+                Premium fashion products including bags,
+                clothing, jewelry, watches, perfumes,
+                and luxury hair collections.
+
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <ul>
+
+                <li><i class="fa-solid fa-location-dot"></i> Nigeria</li>
+<li>
+    <i class="fa-solid fa-phone"></i>
+    <a href="tel:+2348064323281">
+        +234 806 432 3281
+    </a>
+</li>
+
+<li>
+    <i class="fa-solid fa-envelope"></i>
+    <a href="mailto:info@velmira.com">
+        info@velmira.com
+    </a>
+</li>
+            </ul>
+
+        </div>
+
+        <!-- Social -->
+
+<div class="footer-socials">
+
+    <a href="https://www.facebook.com/#" target="_blank">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.instagram.com/#" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://wa.me/#" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</div>
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>&copy; 2026 Velmira. All Rights Reserved.</p>
+
+    </div>
+
+</footer>
+
+<!--========================================
+    TOAST NOTIFICATION
+=========================================-->
+
+<div id="toast" class="toast">
+
+    <i id="toastIcon" class="fa-solid fa-check"></i>
+
+    <span id="toastMessage"></span>
+
+</div>
+
+<!--========================================
+SEARCH OVERLAY
+=========================================-->
+
+<div id="searchOverlay" class="search-overlay">
+
+    <div class="search-overlay-content">
+
+        <!-- Close Button -->
+
+        <button class="close-search" id="closeSearch">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Heading -->
+
+        <h2>Search Velmira</h2>
+
+        <p>
+            Find luxury bags, watches, jewelry,
+            perfumes and more.
+        </p>
+
+        <!-- Search Box -->
+
+        <div class="overlay-search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="overlaySearchInput"
+                placeholder="Search products...">
+
+        </div>
+
+<!-- Results -->
+
+<div
+    class="overlay-section"
+    id="resultsSection">
+
+    <h3>Results</h3>
+
+    <div
+        id="liveSearchResults"
+        class="products-grid">
+
+    </div>
+
+</div>
+
+        <!-- Popular Searches -->
+
+        <div class="overlay-section">
+
+            <h3>Popular Searches</h3>
+
+            <div class="popular-tags">
+
+                <button data-search="bags">Luxury Bags</button>
+                <button data-search="perfumes">Perfumes</button>
+                <button data-search="jewelry">Jewelry</button>
+                <button data-search="hair">Hair</button>
+                <button data-search="watches">Watches</button>
+                <button data-search="shoes">Shoes</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
